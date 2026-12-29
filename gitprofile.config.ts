@@ -70,13 +70,12 @@ const CONFIG = {
     stackoverflow: '', // example: '1/jeff-atwood'
     discord: '',
     telegram: '',
-    website: '',
+    website: 'https://paparu7.github.io/cv/',
     phone: '',
     email: 'jeongmin.c@g.skku.edu',
   },
   resume: {
-    fileUrl:
-      '', // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: 'https://paparu7.github.io/cv/CV.pdf',
   },
   skills: [
     'Python',
